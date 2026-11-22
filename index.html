@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NewsBaba: open source for Tamil</title>
-<meta name="description" content="NewsBaba's open-source projects: an open Tesseract OCR model for printed Tamil, the Tamil interface for the ArtCraft creative apps, and every public repository with its topics.">
+<meta name="description" content="NewsBaba's open-source projects: open Tesseract OCR models for printed Tamil, the Tamil interface for the ArtCraft creative apps, and every public repository with its topics.">
 <meta property="og:title" content="NewsBaba: open source for Tamil">
-<meta property="og:description" content="An open Tesseract OCR model for printed Tamil, the Tamil interface for the ArtCraft apps, and every public repository.">
+<meta property="og:description" content="Open Tesseract OCR models for printed Tamil, the Tamil interface for the ArtCraft apps, and every public repository.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://newsbaba24x7.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -148,14 +148,14 @@ footer { margin: 52px 0 40px; padding-top: 18px; border-top: 1px solid var(--lin
 <div class="wrap">
 
 <header class="hero">
-  <div class="eyebrow">Open source · Tamil language technology · updated 17 Nov 2026</div>
+  <div class="eyebrow">Open source · Tamil language technology · updated 22 Nov 2026</div>
   <h1>Open source for Tamil <span class="ta" lang="ta">தமிழுக்கான திறந்த மூல மென்பொருள்</span></h1>
-  <p class="lede">NewsBaba builds and contributes open-source software that works well in Tamil: an open Tesseract model
-    that reads printed Tamil more accurately, the Tamil interface for the ArtCraft creative apps, and Tamil support in
-    ArtCraft's shared translations and fonts.</p>
+  <p class="lede">NewsBaba builds and contributes open-source software that works well in Tamil: open Tesseract models
+    that read printed Tamil more accurately (proposed as Tesseract's official Tamil model), the Tamil interface for
+    the ArtCraft creative apps, and Tamil support in ArtCraft's shared translations and fonts.</p>
   <div class="summary" aria-label="At a glance">
     <span class="chip"><b>2</b> project pages</span>
-    <span class="chip"><b>16</b> public repositories</span>
+    <span class="chip"><b>20</b> public repositories</span>
     <span class="chip"><b>9</b> ArtCraft apps with Tamil interface work</span>
   </div>
 </header>
@@ -169,15 +169,16 @@ footer { margin: 52px 0 40px; padding-top: 18px; border-top: 1px solid var(--lin
     <article class="feature">
       <div class="kicker">Tamil OCR · Tesseract 5 · Apache-2.0</div>
       <h3>Tamil OCR for Tesseract</h3>
-      <p><b>tam_v3</b>, an open Tesseract model for printed Tamil, trained on openly licensed fonts and 174,624 real
-        scanned lines proofread on Tamil Wikisource, with <b>tamtrain</b>, the tool that trains and tests it.</p>
+      <p><b>tam_v3.1</b>, three open Tesseract models for printed Tamil (best, integer and fast), fine-tuned from tam_v3
+        on real scanned lines proofread on Tamil Wikisource and proposed as Tesseract's official Tamil model. The
+        repository also has <b>tamtrain</b>, the open tool that trained tam_v2 and tam_v3.</p>
       <div class="stats">
-        <span class="stat">46% fewer character errors</span>
+        <span class="stat">73% fewer character errors than stock on real scanned lines</span>
         <a class="stat" href="/tamil-tess-trainer/benchmarks/">See Benchmark Results</a>
       </div>
       <div class="links">
         <a class="btn primary" href="/tamil-tess-trainer/">Open the page</a>
-        <a class="btn" href="https://github.com/newsbaba24x7/tamil-tess-trainer/releases/tag/v3.0.0">Download</a>
+        <a class="btn" href="https://github.com/newsbaba24x7/tamil-tess-trainer/releases/tag/v3.1.0">Download</a>
         <a class="btn" href="https://github.com/newsbaba24x7/tamil-tess-trainer">Repository</a>
       </div>
     </article>
@@ -208,8 +209,10 @@ footer { margin: 52px 0 40px; padding-top: 18px; border-top: 1px solid var(--lin
 
 <section id="repositories">
   <h2>Repositories</h2>
-  <p class="sub">All 16 public repositories. The ArtCraft repositories are forks of
-    <a href="https://github.com/storytold">storytold</a>'s originals, used to prepare Tamil contributions for them.</p>
+  <p class="sub">All 20 public repositories. The ArtCraft repositories are forks of
+    <a href="https://github.com/storytold">storytold</a>'s originals, used to prepare Tamil contributions for them. The
+    Tesseract repositories are forks of <a href="https://github.com/tesseract-ocr">tesseract-ocr</a>'s, used for the
+    tam_v3.1 pull requests.</p>
   <div id="groups"></div>
   <noscript><p>Turn on JavaScript to see the repository list, or browse it on
     <a href="https://github.com/newsbaba24x7?tab=repositories">GitHub</a>.</p></noscript>
@@ -227,22 +230,35 @@ footer { margin: 52px 0 40px; padding-top: 18px; border-top: 1px solid var(--lin
 
 <footer>
   <div>NewsBaba · <a href="https://github.com/newsbaba24x7">github.com/newsbaba24x7</a> · hosted on GitHub Pages</div>
-  <div>Repository list as of 17 November 2026. Source: <a href="https://github.com/newsbaba24x7/newsbaba24x7.github.io">newsbaba24x7.github.io</a>.</div>
+  <div>Repository list as of 22 November 2026. Source: <a href="https://github.com/newsbaba24x7/newsbaba24x7.github.io">newsbaba24x7.github.io</a>.</div>
 </footer>
 
 </div>
 
 <script>
-// One entry per public repository (from GitHub, 17 Nov 2026). "gh" are the repository's GitHub topics;
+// One entry per public repository (from GitHub, 22 Nov 2026). "gh" are the repository's GitHub topics;
 // "subjects" group the repositories on this page.
 const REPOS = [
   { name: "tamil-tess-trainer", group: "tamil", what: "Tamil OCR",
-    desc: "Open Tesseract OCR model for printed Tamil (tam_v3), and the tool that trains and tests it on real scans",
+    desc: "Open Tesseract OCR models for printed Tamil (tam_v3.1), and the tools that train and test them on real scans",
     gh: ["ocr", "tamil", "tesseract", "tesseract-ocr", "traineddata", "wikisource"], subjects: ["tamil", "ocr"], lang: "Python",
     page: "/tamil-tess-trainer/" },
   { name: "artcraft-tamil", group: "tamil", what: "Tamil interface status",
     desc: "Status of the Tamil (ta) interface for the ArtCraft apps",
     gh: [], subjects: ["tamil", "localisation", "artcraft"], lang: "HTML", page: "/artcraft-tamil/" },
+
+  { name: "tessdata_best", group: "tesseract", what: "Best models · tam_v3.1 pull request",
+    desc: "Best (most accurate) trained LSTM models.",
+    gh: [], subjects: ["ocr", "tesseract"], fork: "tesseract-ocr/tessdata_best", pr: "https://github.com/tesseract-ocr/tessdata_best/pull/89" },
+  { name: "tessdata", group: "tesseract", what: "Standard models · tam_v3.1 pull request",
+    desc: 'Trained models with fast variant of the "best" LSTM models + legacy models',
+    gh: [], subjects: ["ocr", "tesseract"], fork: "tesseract-ocr/tessdata", pr: "https://github.com/tesseract-ocr/tessdata/pull/209" },
+  { name: "tessdata_fast", group: "tesseract", what: "Fast models · tam_v3.1 pull request",
+    desc: "Fast integer versions of trained LSTM models",
+    gh: [], subjects: ["ocr", "tesseract"], fork: "tesseract-ocr/tessdata_fast", pr: "https://github.com/tesseract-ocr/tessdata_fast/pull/41" },
+  { name: "tesseract", group: "tesseract", what: "OCR engine",
+    desc: "Tesseract Open Source OCR Engine (main repository)",
+    gh: [], subjects: ["ocr", "tesseract"], home: "https://tesseract-ocr.github.io/", fork: "tesseract-ocr/tesseract" },
 
   { name: "artcraft", group: "apps", what: "Crafting engine",
     desc: "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
@@ -291,6 +307,7 @@ const REPOS = [
 ];
 const GROUPS = [
   { id: "tamil", title: "Tamil projects", note: "Original NewsBaba projects." },
+  { id: "tesseract", title: "Tesseract forks", note: "Forks of the official Tesseract repositories. The three model repositories hold the tam-v3.1 branches of the pull requests that propose tam_v3.1 as Tesseract's Tamil model; the engine fork has no changes of its own." },
   { id: "apps", title: "ArtCraft apps", note: "Forks of storytold's ArtCraft creative apps. Nine of them carry Tamil interface work, tracked on the ArtCraft in Tamil page." },
   { id: "shared", title: "Shared ArtCraft resources", note: "Forks of the translation catalogs and fonts that every ArtCraft app uses; Tamil catalogs and Noto Sans Tamil pins go here." },
   { id: "site", title: "This site", note: "The source of this page." },
@@ -305,6 +322,7 @@ function card(r) {
   const links = [`<a href="${gh(r.name)}">Repository</a>`];
   if (r.page) links.push(`<a href="${r.page}">Project page</a>`);
   if (r.home) links.push(`<a href="${r.home}">Website ↗</a>`);
+  if (r.pr) links.push(`<a href="${r.pr}">Pull request ↗</a>`);
   const tags = r.gh.map(t => `<a class="tag" href="https://github.com/topics/${t}" title="GitHub topic">${esc(t)}</a>`)
     .concat(r.lang ? [`<span class="tag lang">${esc(r.lang)}</span>`] : []).join("");
   return `<article class="repo" data-topics="${topicsOf(r).join(" ")}">
