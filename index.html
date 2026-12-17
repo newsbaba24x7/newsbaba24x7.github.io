@@ -148,15 +148,15 @@ footer { margin: 52px 0 40px; padding-top: 18px; border-top: 1px solid var(--lin
 <div class="wrap">
 
 <header class="hero">
-  <div class="eyebrow">Open source · Tamil language technology · updated 22 Nov 2026</div>
+  <div class="eyebrow">Open source · Tamil language technology · updated 17 Dec 2026</div>
   <h1>Open source for Tamil <span class="ta" lang="ta">தமிழுக்கான திறந்த மூல மென்பொருள்</span></h1>
   <p class="lede">NewsBaba builds and contributes open-source software that works well in Tamil: open Tesseract models
     that read printed Tamil more accurately (proposed as Tesseract's official Tamil model), the Tamil interface for
     the ArtCraft creative apps, and Tamil support in ArtCraft's shared translations and fonts.</p>
   <div class="summary" aria-label="At a glance">
     <span class="chip"><b>2</b> project pages</span>
-    <span class="chip"><b>20</b> public repositories</span>
-    <span class="chip"><b>9</b> ArtCraft apps with Tamil interface work</span>
+    <span class="chip"><b>21</b> public repositories</span>
+    <span class="chip"><b>10</b> ArtCraft apps with Tamil interface work</span>
   </div>
 </header>
 
@@ -189,7 +189,7 @@ footer { margin: 52px 0 40px; padding-top: 18px; border-top: 1px solid var(--lin
         Tamil on in the app, the font pin that brings Noto Sans Tamil, native-speaker review, and screenshots of the
         apps running in Tamil.</p>
       <div class="stats">
-        <span class="stat">9 apps tracked</span>
+        <span class="stat">10 apps and the launcher tracked</span>
       </div>
       <div class="links">
         <a class="btn primary" href="/artcraft-tamil/">Open the page</a>
@@ -209,7 +209,7 @@ footer { margin: 52px 0 40px; padding-top: 18px; border-top: 1px solid var(--lin
 
 <section id="repositories">
   <h2>Repositories</h2>
-  <p class="sub">All 20 public repositories. The ArtCraft repositories are forks of
+  <p class="sub">All 21 public repositories. The ArtCraft repositories are forks of
     <a href="https://github.com/storytold">storytold</a>'s originals, used to prepare Tamil contributions for them. The
     Tesseract repositories are forks of <a href="https://github.com/tesseract-ocr">tesseract-ocr</a>'s, used for the
     tam_v3.1 pull requests.</p>
@@ -230,13 +230,13 @@ footer { margin: 52px 0 40px; padding-top: 18px; border-top: 1px solid var(--lin
 
 <footer>
   <div>NewsBaba · <a href="https://github.com/newsbaba24x7">github.com/newsbaba24x7</a> · hosted on GitHub Pages</div>
-  <div>Repository list as of 22 November 2026. Source: <a href="https://github.com/newsbaba24x7/newsbaba24x7.github.io">newsbaba24x7.github.io</a>.</div>
+  <div>Repository list as of 17 December 2026. Source: <a href="https://github.com/newsbaba24x7/newsbaba24x7.github.io">newsbaba24x7.github.io</a>.</div>
 </footer>
 
 </div>
 
 <script>
-// One entry per public repository (from GitHub, 22 Nov 2026). "gh" are the repository's GitHub topics;
+// One entry per public repository (from GitHub, 17 Dec 2026). "gh" are the repository's GitHub topics;
 // "subjects" group the repositories on this page.
 const REPOS = [
   { name: "tamil-tess-trainer", group: "tamil", what: "Tamil OCR",
@@ -246,6 +246,9 @@ const REPOS = [
   { name: "artcraft-tamil", group: "tamil", what: "Tamil interface status",
     desc: "Status of the Tamil (ta) interface for the ArtCraft apps",
     gh: [], subjects: ["tamil", "localisation", "artcraft"], lang: "HTML", page: "/artcraft-tamil/" },
+  { name: "tamil-ocr-os-fonts", group: "tamil", what: "Tamil OCR test files",
+    desc: "Draws test files for the open Tamil OCR models with the Tamil fonts that come with Windows and macOS, on GitHub's own runners",
+    gh: [], subjects: ["tamil", "ocr"], lang: "Python" },
 
   { name: "tessdata_best", group: "tesseract", what: "Best models · tam_v3.1 pull request",
     desc: "Best (most accurate) trained LSTM models.",
@@ -264,14 +267,14 @@ const REPOS = [
     desc: "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
     gh: [], subjects: ["artcraft", "creative-apps"], lang: "Rust", home: "https://getartcraft.com", fork: "storytold/artcraft" },
   { name: "photocraft", group: "apps", what: "Image editing",
-    desc: "PhotoCraft: An open-source, photo editor written by scratch in pure Rust",
+    desc: "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
     gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", home: "https://getartcraft.com/apps/photocraft", fork: "storytold/photocraft" },
   { name: "vectorcraft", group: "apps", what: "Vector illustration",
     desc: "VectorCraft: An open-source vector art tool written from scratch in pure Rust",
     gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", home: "https://getartcraft.com/apps/vectorcraft", fork: "storytold/vectorcraft" },
   { name: "pdfcraft", group: "apps", what: "PDF editing",
-    desc: "PdfCraft: An open-source PDF reader and editor written by scratch in pure Rust",
-    gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", home: "https://getartcraft.com/apps/printcraft", fork: "storytold/pdfcraft" },
+    desc: "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+    gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", home: "https://getartcraft.com/apps/pdfcraft", fork: "storytold/pdfcraft" },
   { name: "cadcraft", group: "apps", what: "2D and 3D drafting",
     desc: "CADCraft: computer-aided design and drafting — an open-source, clean-room CAD application in pure Rust",
     gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", fork: "storytold/cadcraft" },
@@ -282,7 +285,7 @@ const REPOS = [
     desc: "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
     gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", home: "https://getartcraft.com/apps/filmcraft", fork: "storytold/filmcraft" },
   { name: "wordcraft", group: "apps", what: "Word processing",
-    desc: "An open-source, clean-room reimplementation of Microsoft Word in pure Rust",
+    desc: "WordCraft: an open-source, clean-room word processor in pure Rust",
     gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", home: "https://getartcraft.com/apps/wordcraft", fork: "storytold/wordcraft" },
   { name: "deckcraft", group: "apps", what: "Presentations",
     desc: "DeckCraft: presentations and slide shows; an open-source, clean-room presentation app in pure Rust. Part of the ArtCraft Crafting Apps.",
