@@ -190,6 +190,8 @@ footer { margin: 52px 0 40px; padding-top: 18px; border-top: 1px solid var(--lin
         apps running in Tamil.</p>
       <div class="stats">
         <span class="stat">10 apps and the launcher tracked</span>
+        <span class="stat">2 apps merged</span>
+        <span class="stat">8 apps reviewed by native speakers; newest rows next</span>
       </div>
       <div class="links">
         <a class="btn primary" href="/artcraft-tamil/">Open the page</a>
@@ -277,7 +279,7 @@ const REPOS = [
     gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", home: "https://getartcraft.com/apps/pdfcraft", fork: "storytold/pdfcraft" },
   { name: "cadcraft", group: "apps", what: "2D and 3D drafting",
     desc: "CADCraft: computer-aided design and drafting — an open-source, clean-room CAD application in pure Rust",
-    gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", fork: "storytold/cadcraft" },
+    gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", home: "https://getartcraft.com/apps/cadcraft", fork: "storytold/cadcraft" },
   { name: "lightcraft", group: "apps", what: "Photo library and development",
     desc: "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
     gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", home: "https://getartcraft.com/apps/lightcraft", fork: "storytold/lightcraft" },
@@ -289,10 +291,10 @@ const REPOS = [
     gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", home: "https://getartcraft.com/apps/wordcraft", fork: "storytold/wordcraft" },
   { name: "deckcraft", group: "apps", what: "Presentations",
     desc: "DeckCraft: presentations and slide shows; an open-source, clean-room presentation app in pure Rust. Part of the ArtCraft Crafting Apps.",
-    gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", home: "https://getartcraft.com/apps/slidecraft", fork: "storytold/deckcraft" },
+    gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", home: "https://getartcraft.com/apps/deckcraft", fork: "storytold/deckcraft" },
   { name: "gridcraft", group: "apps", what: "Spreadsheets",
     desc: "GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.",
-    gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", fork: "storytold/gridcraft" },
+    gh: [], subjects: ["artcraft", "creative-apps", "tamil-interface"], lang: "Rust", home: "https://getartcraft.com/apps/gridcraft", fork: "storytold/gridcraft" },
   { name: "figcraft", group: "apps", what: "Interface design",
     desc: "FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust",
     gh: [], subjects: ["artcraft", "creative-apps"], lang: "Rust", home: "https://getartcraft.com/apps/figcraft", fork: "storytold/figcraft" },
@@ -312,7 +314,7 @@ const GROUPS = [
   { id: "tamil", title: "Tamil projects", note: "Original NewsBaba projects." },
   { id: "tesseract", title: "Tesseract forks", note: "Forks of the official Tesseract repositories. The three model repositories hold the tam-v3.1 branches of the pull requests that propose tam_v3.1 as Tesseract's Tamil model; the engine fork has no changes of its own." },
   { id: "apps", title: "ArtCraft apps", note: "Forks of storytold's ArtCraft creative apps. Nine of them carry Tamil interface work, tracked on the ArtCraft in Tamil page." },
-  { id: "shared", title: "Shared ArtCraft resources", note: "Forks of the translation catalogs and fonts that every ArtCraft app uses; Tamil catalogs and Noto Sans Tamil pins go here." },
+  { id: "shared", title: "Shared ArtCraft resources", note: "Forks of the translation catalogs and fonts that every ArtCraft app uses. The Tamil catalogs go to craft-i18n, and craft-fonts has had Noto Sans Tamil since 11 November 2026." },
   { id: "site", title: "This site", note: "The source of this page." },
 ];
 const LABEL = { "tamil-interface": "Tamil interface", "creative-apps": "creative apps", "localisation": "localisation" };
